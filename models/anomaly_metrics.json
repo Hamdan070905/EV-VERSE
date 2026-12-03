@@ -1,0 +1,26 @@
+{
+    "accuracy": 1.0,
+    "normal_precision": 1.0,
+    "normal_recall": 1.0,
+    "anomaly_precision": 1.0,
+    "anomaly_recall": 1.0,
+    "anomaly_f1": 1.0,
+    "confusion_matrix": [
+        [
+            250,
+            0
+        ],
+        [
+            0,
+            50
+        ]
+    ],
+    "features": [
+        "battery_temperature",
+        "battery_voltage",
+        "battery_current",
+        "motor_power_kw",
+        "battery_soc",
+        "battery_power_kw"
+    ]
+}

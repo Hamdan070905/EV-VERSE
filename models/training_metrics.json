@@ -1,0 +1,19 @@
+{
+    "dataset_records": 400,
+    "energy_model": {
+        "model": "ENERGY CONSUMPTION PREDICTOR",
+        "training_records": 320,
+        "testing_records": 80,
+        "MAE": 0.7316467313968745,
+        "RMSE": 1.039693850759964,
+        "R2": 0.9989670743654704
+    },
+    "range_model": {
+        "model": "EV RANGE PREDICTOR",
+        "training_records": 244,
+        "testing_records": 61,
+        "MAE": 20.18502499219257,
+        "RMSE": 33.208966885299624,
+        "R2": 0.9505768258810966
+    }
+}
